@@ -1,0 +1,384 @@
+/*============================================================================
+Basic typography
+============================================================================*/
+
+
+
+
+
+
+/*============================================================================
+Basic layout and typography behavior
+============================================================================*/
+div, h1, h2, h4, p, img {
+	position: relative;
+	box-sizing: border-box;
+	overflow: hidden;
+}
+
+div, img, h1 {
+	width: 100%;
+}
+
+body {
+	background-color: #ffffff;
+	margin: 0pt;
+	font-family: 'Open sans', sans-serif;
+	font-size: 12pt;
+	line-height: 1.6;
+}
+body { font-size: 16pt; background-color: #c0c0c0;; }
+
+@media screen and (max-width: 799px) {
+	body { font-size: 12pt;	line-height: 1.5; }
+}
+
+
+/*============================================================================
+Headers
+============================================================================*/
+h1 {
+	margin-top: 1em;
+	margin-bottom: 1em;
+	text-transform: uppercase;
+	letter-spacing: .032em;
+	font-size: 32pt;
+	font-weight: 400;;
+}
+
+h2 {
+	margin-top: 2em;
+	margin-bottom: 0pt;
+	font-weight: 600;;
+	font-size: 1.8em;
+	text-transform: uppercase;
+	letter-spacing: .032em;
+}
+
+h3, h2.l3 {
+	font-size: 1.2em;
+	margin-top: 2em;
+	margin-bottom: 0em;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	font-weight: 600;;
+}
+
+h4, h2.l4, h3.l4 {
+	font-size: 1em;
+	margin-top: 1em;
+	margin-bottom: 0em;
+	text-transform: none;
+	font-weight: 700;;
+}
+
+h4:first-of-type, h5:first-of-type, h4 + h5 {
+	margin-top: 0em;
+}
+
+h5 {
+	margin-top: 1.4em;
+	margin-bottom: 0em;
+	font-weight: 700;;
+}
+
+@media screen and (max-width: 799px) {
+	h1 { font-size: 20pt; }
+	h2 { font-size: 16pt; }
+	h2.l3, h2.l4 { font-size: 12pt; }
+}
+
+@media screen and (max-width: 399px) {
+	h1 { font-size: 14pt; }
+	h2 { font-size: 14pt; }
+	h2.l3, h2.l4 { font-size: 12pt; }
+}
+
+@media screen and (max-width: 399px) {
+	h4, h5 { font-size: 12pt; }
+}
+
+
+/*============================================================================
+Text
+============================================================================*/
+p {
+	margin-top: 0em;
+	margin-bottom: 0em;
+	font-weight: 400;;
+}
+
+p + p {
+	margin-top: 0.7em;
+}
+
+p + h4, p + h4:first-of-type, p + h5, p + h5:first-of-type {
+	margin-top: 1.4em;
+}
+
+h2 + p, h4 + p, h5 + p {
+	margin-top: 0em;
+}
+
+
+/*============================================================================
+Bullet lists
+============================================================================*/
+ul, li {
+	margin-bottom: 0em;
+	margin-top: 0em;
+}
+
+ul {
+	padding-left: 2em;
+}
+
+li {
+	padding-bottom: 0em;
+	padding-left: 0em;
+	padding-right: 2em;
+}
+
+p + ul {
+	margin-top: 0em;
+}
+
+ul + p {
+	margin-top: 1.4em;
+}
+
+
+/*============================================================================
+Tables
+============================================================================*/
+th, td {
+	padding-right: 3em;
+	text-align: left;
+}
+
+/*============================================================================
+Document structure
+============================================================================*/
+div.webBodyAll {
+	width: 100%;
+	padding-top: 90px;				
+	background-color: white;
+}
+
+div.webBodyCenter {
+	max-width: 800px;
+	padding-left: 16px;
+	padding-right: 16px;
+	margin-left: auto;
+	margin-right: auto;
+	overflow: visible;
+}
+
+div.webBodyContents {
+	padding-bottom: 120px;
+}
+
+@media screen and (max-width: 799px) {
+	div.webBodyAll { padding-bottom: 80px; }
+	div.webBodyContents { padding-bottom: 32px; }
+}
+
+
+/*============================================================================
+Footer
+============================================================================*/
+div.webFooter {
+	margin-bottom: 40pt;
+	line-height: 120px;
+	color: #808080;
+}
+
+div.webFooter {
+height: auto;
+background-color: #c0c0c0;; }
+
+img.footerCCImage {
+width: auto; }
+
+div.webFooter p, div.webFooter a {
+margin-top: 40px;
+margin-bottom: 40px;
+line-height: 20px;
+color: black; }
+
+@media screen and (max-width: 799px) {
+	div.webFooter p { line-height: 1.5em; padding-top: 10px; padding-bottom: 10px; }
+}
+
+
+/*============================================================================
+Letter
+============================================================================*/
+p.letterDate {
+	margin-top: 4em;
+	margin-bottom: 2em;
+	color: #808080;
+}
+
+p.quote {
+	margin-left: 24pt;
+	margin-right: 24pt;
+	margin-bottom: 0pt;
+	color: #808080;
+	font-style: italic;
+}
+
+
+/*----------------------------------------------------------------------------
+1.2
+Header bar
+We use headroom.js for our auto-vanishing headers.
+----------------------------------------------------------------------------*/
+div.webHeaders {
+	position: fixed;
+	top: 0px;
+	width: 100%;
+	overflow: visible;
+}
+
+div.webHeaderBar {
+	height: 60px;
+	width: 100%;
+	line-height: 60px;
+	overflow: visible;
+	background-color: #808080;
+	font-weight: 400;;
+}
+span.headLogo {
+	float: left;
+	padding-right: 24pt;
+	color: white;
+	text-align: right;
+	font-size: 17pt;
+	letter-spacing: .064em;
+	text-decoration: none;
+	font-weight: 400;;
+}
+
+div.mainNav {
+	width: auto;
+	float: right;
+}
+
+.headMenu {
+	float: left;
+}
+
+.webHeaderBar a.mainNav {
+	padding-left: 24pt;
+	padding-top: 3px;
+	height: 57px;
+	text-decoration: none;
+	font-size: 12pt;
+	letter-spacing: .064em;
+	font-weight: 300;;
+	color: #e0e0e0;
+}
+
+div.webHeaderBar {
+height: 90px;
+line-height: 90px;
+background-color: #c0c0c0; }
+span.headLogo {
+color: black;
+font-weight: 600;; }
+.webHeaderBar a.mainNav {
+height: 87px;
+color: black;
+font-weight: 400;; }
+
+@media screen and (max-width: 799px) {
+	span.headLogo { padding-right: 16px; font-size: 14pt; }
+	div.mainNav a.mainNav { display: none; }
+}
+
+@media screen and (max-width: 399px) {
+	span.headLogo { font-size: 12pt; }
+}
+
+/*------------------------------------------------------------------------------
+1.3
+Navigation dropdown
+We use this on mobile to display menu items that wouldn't fit in the main
+header bar.
+----------------------------------------------------------------------------*/
+div.navButton {
+	width: auto;
+	position: relative;
+	display: inline-block;
+	float: right;
+	overflow: visible;
+}
+
+button.navButton, button.navButton:hover {
+	height: 60px;
+	width: 80px;
+	color: white;
+	font-size: 24pt;
+	border: none;
+	background-color: #808080;
+	text-align: center;
+}
+
+div#navMenu {
+	display: none;
+	position: absolute;
+	left: -140px;
+	width: 220px;
+	z-index: 1;
+	font-size: 12pt;
+}
+
+div#navMenu a {
+	display: block;
+	height: 40px;
+	width: 200px;
+	line-height: 40px;
+	padding-left: 20px;
+	text-decoration: none;
+	font-size: 12pt;
+	letter-spacing: .064em;
+	font-weight: 300;;
+	background-color: #808080;
+	color: white;
+}
+
+.headroom {
+	will-change: transform;
+	transition: transform 200ms linear;
+}
+.headroom--pinned {
+	transform: translateY(0%);
+}
+.headroom--unpinned {
+	transform: translateY(-100%);
+}
+
+button.navButton, button.navButton:hover {
+background-color: #c0c0c0; color: black; }
+div#navMenu a {
+background-color: #c0c0c0; color: black; }
+
+@media screen and (min-width: 800px) {
+	div.navButton { display: none; }
+}
+
+@media screen and (max-width: 399px) {
+	button.navButton, button.navButton:hover { width: 40px; font-size: 18pt; }
+	#navMenu { left: -180px; }
+}
+
+/*------------------------------------------------------------------------------
+Including and excluding text
+------------------------------------------------------------------------------*/
+div.includeSection {
+}
+
+div.dontIncludeSection{
+	display: none;
+}
